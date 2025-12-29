@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Juego Triki</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Juego Triki (Tic‑Tac‑Toe)</h1>
+      <div class="controls">
+        <label
+          >Jugador 1 Emoji:
+          <select id="emoji1">
+            <option value="❌">❌</option>
+            <option value="⭕">⭕</option>
+            <option value="😺">😺</option>
+            <option value="🐵">🐵</option>
+          </select></label
+        >
+        <label
+          >Jugador 2 Emoji:
+          <select id="emoji2">
+            <option value="⭕">⭕</option>
+            <option value="❌">❌</option>
+            <option value="🐵">🐵</option>
+            <option value="😺">😺</option>
+          </select></label
+        >
+        <button id="restart">Reiniciar</button>
+        <button id="themeToggle">Tema</button>
+        <button id="soundToggle">Sonido: ON</button>
+      </div>
+      <div id="status" class="status"></div>
+      <div id="board" class="board"></div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
